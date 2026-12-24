@@ -1,7 +1,6 @@
 <h1 align="center">Marin Dinchev</h1>
 
 <p align="center">
-  Technical University of Sofia graduate
 </p>
 
 <p align="center">
